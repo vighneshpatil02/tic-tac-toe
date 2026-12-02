@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #002935;
+    color: #c2e5f2;
+     text-align: center;
+}
+h1{
+    font-size: 3rem;
+    margin-top: 3rem;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+.game{
+    height: 90%;
+    width: 31%;
+     display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 1rem ;
+}
+.box{
+    color: #2e4c3d;
+    background: white;
+    font-size: 5rem;
+    height: 30%;
+    width: 30%;
+    border-radius: 1.5rem;
+    box-shadow: 0 0 4rem rgb(109, 104, 104);
+}
+#reset{
+    margin-top: 1rem;
+  padding: 1.25rem;
+  font-size: 1.50rem;
+  color: #002935;
+  background-color: #c2e5f2; 
+  border-radius: 2rem;
+  border: none;
+  box-shadow:0 0 4rem rgb(215, 208, 208);
+}
+.parent{
+    display:flex;
+    justify-content: center;
+}
+.winner{
+   color: #002935;
+   background-color: #c2e5f2;
+   height: 15rem;
+   width: 25rem;
+   text-align: center;
+   align-content: center;
+   position: fixed;
+   margin-top: 15rem;
+   border-radius: 1.5rem;
+}
+.congraulations{
+    font-size: 2rem;
+    font-weight: bolder;
+}
+.hide{
+    display: none;
+}
+.New-game{
+    height: 4rem;
+    width: 6rem;
+    background-color: #002935;
+    color: #c2e5f2;
+    border-radius: 1rem;
+    margin-top: 2rem;
+}
